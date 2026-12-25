@@ -1,0 +1,17 @@
+{
+  "name": "Vesper",
+  "version": "1.0.0",
+  "authors": [
+    "Pleasure1234"
+  ],
+  "licenseUrl": "https://vrm.dev/licenses/1.0/",
+  "avatarPermission": "onlyAuthor",
+  "allowExcessivelyViolentUsage": false,
+  "allowExcessivelySexualUsage": false,
+  "commercialUsage": "personalNonProfit",
+  "allowPoliticalOrReligiousUsage": false,
+  "allowAntisocialOrHateUsage": false,
+  "creditNotation": "required",
+  "allowRedistribution": false,
+  "modification": "prohibited"
+}

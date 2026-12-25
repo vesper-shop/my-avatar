@@ -1,0 +1,33 @@
+{
+ "character_name": "Vesper",
+ "archetype": "anime_standard",
+ "gender_presentation": "adult_female",
+ "age": 20,
+ "must_keep_traits": [
+  "black_to_pale_gold_hair_gradient",
+  "right_ear_upright_left_ear_tip_folded",
+  "gold_four_point_star_clip_on_her_right",
+  "identical_dusk_eyes_night_blue_to_amber_vertical_pupil",
+  "gold_cross_pendant",
+  "cream_hoodie_gold_lining",
+  "charcoal_pleated_skirt_mid_upper_thigh",
+  "opaque_black_leggings",
+  "cream_slouch_socks",
+  "chunky_black_boots",
+  "black_tail_gold_tip"
+ ],
+ "palette_srgb": {
+  "skin": "#FEE3CB",
+  "hair_outer": "#2B2625",
+  "hair_inner": "#E0B469",
+  "eye_iris": "#3A3F7A",
+  "costume_primary": "#F5EAD2",
+  "costume_secondary": "#4A4041",
+  "costume_accent": "#D9A93C"
+ },
+ "hidden_layer_intent": {
+  "mode": "culled",
+  "under_outerwear": "none_modelled",
+  "under_shoes": "none_modelled"
+ }
+}
